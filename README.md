@@ -32,7 +32,7 @@ ismail = {
     "location": "Casablanca, Morocco 🇲🇦",
     "focus": ["Real-time pipelines", "Big Data", "Machine Learning", "RAG / LLMs"],
     "currently": "Building data pipelines & exploring AI agents",
-    "certifications": ["DP-600", "DP-900", "AZ-900","AWS" "CCNA"]
+    "certifications": ["DP-700", "DP-900", "AZ-900","AWS" "CCNA"]
 }
 ```
 
@@ -90,7 +90,7 @@ ismail = {
 
 | Badge | Certification |
 |---|---|
-| 🔷 | DP-600 – Microsoft Fabric Data Engineer Associate | 
+| 🔷 | DP-700 – Microsoft Fabric Data Engineer Associate | 
 | 🔷 | DP-900 – Microsoft Azure Data Fundamentals | 
 | ☁️ | AZ-900 – Microsoft Azure Fundamentals | 
 | ☁️ | AWS Certified Cloud Practitioner  | 
